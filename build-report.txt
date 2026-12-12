@@ -1,0 +1,98 @@
+96 timeline entries built from media/
+
+1961        life       note       Born, Lower Hutt, Wellington, NZ
+1966        life       note       Moved to Raumati South, Kapiti Coast, NZ
+1974        life       video      Boating Accident – Ruth Webber mother aged 42 RIP
+1975        life       note       Started Kapiti College
+1980        life       note       Vegetarian house, Wellington, NZ
+1981        life       note       Travels through Asia and Europe
+1986        life       note       Became a Buddhist with the FWBO
+1989        creation   photo      Paramata Hills
+1989        creation   photo      Stained Glass
+1989        life       note       Foundation Studies in Art and Design, AUT, Auckland, NZ
+1989-07     creation   photo      Twilight
+1989-11     life       photo      On the ferry from Sydney to Manly
+1990-07     creation   gallery    Book of Changes  (3 items)
+1990-07     creation   photo      Life-Drawing 3
+1990-07     creation   photo      Maria
+1990-07     creation   photo      Memory of NZ Hills
+1990-07-01  life       note       Ski Lift Operator, Mt Ruapehu
+1990-08     creation   photo      Life Drawing
+1990-08     creation   photo      Windows 2
+1990-08     creation   photo      Windows After Rothko
+1990-09     creation   photo      Thomas Davidson R.I.P
+1990-10     creation   photo      Gateway 1
+1991        life       note       Solo exhibition, Mt Cook Cafe, Wellington
+1996        life       note       First house in Henderson, Auckland
+1998        creation   gallery    Self portrait Studies  (4 items)
+1998        creation   photo      Entry into the Spiritual in Art competition
+1998        creation   photo      Landscape photo, Matamata, NZ
+1998        creation   photo      Monolith II
+1998        creation   photo      Self Portrait
+1998        life       note       Lone Kauri Forest Restoration Project
+1999        life       note       Art and Faith Competition, Holy Trinity Cathedral
+2004        creation   photo      Pencarrow Heads
+2007        life       note       Academy of Realist Art
+2007        life       note       Trained as an Iyengar Yoga Teacher
+2008        creation   gallery    Printmaking Weekend with Bev Truloff  (9 items)
+2008        creation   photo      Karekare Coast
+2008        creation   photo      Waiouru
+2009        creation   photo      Mt Ngauruhoe
+2009        creation   gallery    Molesworth Series  (14 items)
+2009        life       note       Detritus, Paihia Library
+2009        life       note       Moved to Paihia
+2010        creation   gallery    Gouache on paper  (4 items)
+2010        influence  note       Sue (Clare) Daly
+2010        life       note       Certificate in Applied Arts
+2010        life       note       Landscape Painters of the Hokianga
+2010        life       note       Student Midyear Show, Rawene Campus
+2010-01     life       note       Flaxroots workshop
+2011        creation   video      BVA Fade to Black dunedin NZ
+2011        creation   gallery    Life Drawings  (2 items)
+2011        creation   photo      Walk 1984
+2011-06     creation   gallery    Queenstown trip  (16 items)
+2012        creation   video      Graduate Diploma in Fine Art – Final project
+2012        creation   note       Metaphysics
+2012        creation   photo      I am Scared
+2012        creation   video      Spirit
+2012        influence  note       Bill Viola exhibition
+2012        life       note       Diploma in Applied Arts
+2012        life       note       Qualified as a Volunteer Structure Firefighter
+2012        life       note       Student End of Year Show, Hokianga Art Gallery
+2013        life       note       Boundary Crossings, with Rose Bond
+2013        life       note       Graduate Diploma in Fine Arts
+2013        life       note       Graduate End of Year Show, Wanganui
+2013-12     life       note       Vytlacil Campus, Art Students League, Sparkill, NY
+2014        creation   photo      Satellite
+2016        creation   video      A Vacant Lot of Cabbages
+2016        influence  note       Martin Rumsby
+2016        influence  note       Phil Solomon, American Falls
+2016        life       note       Graduate Diploma in Teaching (Secondary)
+2017        life       note       Boundary Crossings
+2017-01     life       note       River Print exhibition, Edith Gallery
+2017-10-13  life       note       Art and Revolution Symposium
+2018        influence  note       Ecstatic Truth Symposium, Lisbon
+2018        influence  note       Started the ACA program, Austin, TX
+2018        life       note       Arrived in Barcelona, Spain
+2018        life       note       First trip to Israel
+2018        life       note       University of Washington, Friday Harbor
+2019        creation   video      Fire in my soul Brussels belgium 16mm bolex film
+2019        influence  note       Light Cone, Paris
+2020        creation   gallery    River – stills from the final animation  (10 items)
+2020        creation   video      Sacred and antropocene
+2020        creation   gallery    Tzfat photos  (6 items)
+2020        creation   video      River
+2020        creation   video      X-RAY
+2020        life       video      Covid Pandemic
+2020        life       note       Masters in Audiovisual Arts, Film & Animation, with Distinction
+2020        life       note       Road trip across the American West
+2020-01     creation   note       150 Psalms Project
+2020-01     life       note       The Remuh Cemetery
+2020-10-20  life       note       Married my 2nd wife Amy Emunah Rappaport
+2022        creation   video      Israel with love
+2023        creation   video      Tzfat Israel artist interviews
+2023-10-07  life       note       October 7th
+2024-10-01  life       video      Iranian Missile Attack
+2026        life       note       Chinese Acupuncture
+2026-07     creation   photo      Tzukim in the Arava
+2026-12     creation   video      This Website
